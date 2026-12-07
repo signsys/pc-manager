@@ -1,6 +1,6 @@
 # pc-manager 작업 지침
 
-이 저장소는 Windows 노트북의 초기 설정 절차와 장비별 관리 기록을 보관한다. 새 노트북을 설정할 때는 [Windows 노트북 설정 가이드](docs/windows-laptop-setup.md)에서 시작한다.
+이 저장소는 Windows 노트북의 초기 설정 절차와 장비별 관리 기록을 보관한다. 새 노트북을 설정할 때는 [Windows 노트북 설정 가이드](docs/setup/windows-laptop-setup.md)에서 시작한다.
 
 ## 작업 경로와 장비 확인
 
@@ -8,9 +8,32 @@
 - 시스템 명령을 실행하기 전에 현재 호스트와 요청 대상 장비가 일치하는지 확인한다. 다른 PC에서 저장소를 클론한 경우에도 NW-112의 설정값을 그대로 적용하지 않는다.
 - 기존 설정과 실제 상태를 먼저 조회하고, 요청 범위에서 변경한다. 재부팅이나 네트워크 중단이 필요한 경우 영향과 필요한 사용자 조작을 알린다.
 
-## 설치·설정 문서
+## 폴더 구조
 
-- 여러 장비에 공통으로 적용하는 설치 및 설정 절차는 `docs/` 아래에 Markdown으로 저장한다.
+```text
+pc-manager/
+├── README.md
+├── AGENTS.md
+├── chat/
+│   └── chat-paths.txt
+└── docs/
+    ├── setup/
+    │   └── windows-laptop-setup.md
+    └── NW-112/
+        ├── Readme.md
+        ├── system-info.md
+        ├── docker-installation.md
+        └── ubuntu-desktop-options.md
+```
+
+- `chat/`에는 채팅의 작업 경로와 문서 저장 위치를 기록합니다.
+- `docs/setup/`에는 여러 PC에서 재사용하는 설치·설정 절차를 둡니다.
+- `docs/<장비 ID>/`에는 장비별 문서 목록, 설치 내역, 설정값, 검증 결과를 둡니다.
+
+## 문서 배치
+
+- `docs/` 바로 아래에는 하위 폴더만 둔다. 새 문서는 해당 주제 또는 장비의 하위 폴더에 저장한다.
+- 여러 장비에 공통으로 적용하는 설치 및 설정 절차는 `docs/setup/`에 Markdown으로 저장한다.
 - 특정 장비의 설치 내역, 설정값, 검증 결과는 `docs/<장비 ID>/` 아래에 기록한다.
 - 루트 `README.md`에는 저장소 소개와 주요 문서 링크를 둔다. 설치 명령과 설정 절차는 `docs/`의 문서에 둔다.
 
