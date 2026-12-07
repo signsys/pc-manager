@@ -1,5 +1,7 @@
-Chat home: C:\Users\name\NAS\RS1221P\Drive\projects\pc-manager
-Chat working folder: C:\Users\name\NAS\RS1221P\Drive\projects\pc-manager\chat
-Laptop NW-112 information: pc-manager\docs\NW-112
+All paths below are relative to the repository root.
+
+Chat home: .
+Chat working folder: chat
+Laptop NW-112 information: docs/NW-112
 Default format for basic information files: Markdown (.md)
-Maintain the NW-112 information file index in docs\NW-112\Readme.md when adding or renaming files.
+Maintain the NW-112 information file index in docs/NW-112/Readme.md when adding or renaming files.
